@@ -280,7 +280,8 @@
     .triage-foot{margin-top:14px;font-size:12px;line-height:1.6;color:var(--muted)}
 
     /* ── About ─────────────────────────────────────────── */
-    .about-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:start}
+    .about-grid{display:grid;grid-template-columns:1fr}
+    .about-copy{max-width:760px}
     .about-copy p{font-size:15.5px;line-height:1.85;color:var(--body);margin-bottom:14px}
     .about-copy p strong{color:var(--heading);font-weight:700}
     .facts{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:8px 22px;box-shadow:var(--shadow)}
@@ -424,7 +425,7 @@
     .faq-item.open .faq-a{display:block}
 
     /* ── Location ──────────────────────────────────────── */
-    .loc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}
+    .loc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:28px}
     .loc-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
     .loc-row{display:flex;gap:13px;padding:13px 0;border-top:1px solid var(--line-soft)}
     .loc-row:first-child{border-top:0;padding-top:0}
@@ -444,7 +445,7 @@
     .loc-side::after{content:"";position:absolute;right:-100px;bottom:-100px;width:280px;height:280px;border-radius:50%;border:44px solid rgba(255,255,255,.035);pointer-events:none}
     .loc-side h3{position:relative;z-index:1;font-size:21px;font-weight:800;letter-spacing:-0.035em;line-height:1.4}
     .loc-side p{position:relative;z-index:1;margin-top:8px;font-size:14px;line-height:1.75;color:var(--panel-muted)}
-    .side-rows{position:relative;z-index:1;display:grid;gap:8px}
+    .side-rows{position:relative;z-index:1;display:grid;gap:10px}
     .side-row{display:flex;justify-content:space-between;gap:12px;padding:10px 13px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px}
     .side-row span:first-child{color:var(--panel-muted)}
     .side-row span:last-child{font-weight:700;color:#fff}
@@ -667,6 +668,7 @@
       .forms-note-ic{flex-basis:30px;height:30px}
       .forms-note strong{font-size:13px}
       .forms-note p{font-size:12.5px}
+      .loc-grid{gap:16px;margin-top:20px}
       .loc-card,.loc-side{padding:20px 16px}
       .loc-side h3{font-size:18px}
       .copy-inline{margin-left:0;margin-top:4px}
@@ -1233,19 +1235,6 @@
               개인정보 보호를 최우선으로, 명의자 확인과 적법한 절차를 거친 의뢰만 접수합니다.
             </p>
           </div>
-          <aside class="facts reveal" aria-label="회사 기본 정보">
-            <dl>
-              <div class="fact-row"><dt>상호</dt><dd>(주)포렌텍 · ForenTek, Co., LTD.</dd></div>
-              <div class="fact-row"><dt>대표</dt><dd>조병규</dd></div>
-              <div class="fact-row"><dt>사업자등록번호</dt><dd>107-88-06128</dd></div>
-              <div class="fact-row"><dt>통신판매업신고</dt><dd>제2015-인천남구-0113호</dd></div>
-              <div class="fact-row"><dt>본사</dt><dd>[22221] 인천광역시 미추홀구 소성로 185번길 15 호은빌딩 4층 401호 (학익동)</dd></div>
-              <div class="fact-row"><dt>대표전화</dt><dd>070-7768-0089</dd></div>
-              <div class="fact-row"><dt>팩스</dt><dd>032-207-0269</dd></div>
-              <div class="fact-row"><dt>이메일</dt><dd>support@forentek.co.kr</dd></div>
-              <div class="fact-row"><dt>영업시간</dt><dd>평일 09:00–18:30 · 토요일 10:00–14:00 (일·공휴일 휴무)</dd></div>
-            </dl>
-          </aside>
         </div>
 
         <div class="about-points reveal">
