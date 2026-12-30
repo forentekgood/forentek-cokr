@@ -6,7 +6,11 @@
   <title>(주)포렌텍 | 디지털·모바일 포렌식 공식 센터 · 인천 미추홀구 본사</title>
   <meta name="description" content="(주)포렌텍 공식 홈페이지. 인천 법원 앞 본사에서 스마트폰·저장매체 데이터 복구와 디지털 포렌식 상담을 진행합니다. 1,600+ 모델 지원, 1차 확인 1~3시간, 전체 기간 최대 2주 안내.">
   <meta name="theme-color" content="#ffffff">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://forentek.co.kr/">
+  <meta property="og:url" content="https://forentek.co.kr/">
+  <meta name="google-site-verification" content="kE603Uw-bNigJCkWqcwAsyPGPDZUxBWWzrC0GpatuGg" />
+  <meta name="naver-site-verification" content="578c4212ba5ee404724f9efff54c9a2c34bcac0f" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B1A33'/%3E%3Cpath d='M13 10h15v5H18v4h9v5h-9v7h-5z' fill='%23fff'/%3E%3C/svg%3E">
   <script>
     /* 테마 선반영(깜빡임 방지) — 기본값은 라이트 */
@@ -911,6 +915,30 @@
       }
     ]
   }
+  </script>
+
+  <!-- Google tag (gtag.js) · GA4 forentek.co.kr (G-6Z86DLJ2B8) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6Z86DLJ2B8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6Z86DLJ2B8');
+  </script>
+  <script>
+    /* GA4 상담 클릭 이벤트: 전화(tel:) / 카카오톡 오픈채팅 */
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      try {
+        if (href.indexOf('tel:') === 0) {
+          gtag('event', 'contact_click', { method: 'phone' });
+        } else if (href.indexOf('open.kakao.com') !== -1) {
+          gtag('event', 'contact_click', { method: 'kakao' });
+        }
+      } catch (err) {}
+    }, true);
   </script>
 </head>
 <body id="top">
