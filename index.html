@@ -277,8 +277,6 @@
     .tpanel-warn p{font-size:13px;line-height:1.62;color:var(--warn-text)}
     .triage-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
     .triage-actions .btn{height:44px;padding:0 16px;font-size:14px}
-    .triage-link{margin-left:auto;font-size:13px;font-weight:700;color:var(--accent-ink);text-decoration:none;white-space:nowrap}
-    .triage-link:hover{text-decoration:underline}
     .triage-foot{margin-top:14px;font-size:12px;line-height:1.6;color:var(--muted)}
 
     /* ── About ─────────────────────────────────────────── */
@@ -585,7 +583,6 @@
       .forms-grid{grid-template-columns:1fr}
       .foot-grid{grid-template-columns:1fr 1fr}
       .foot-brand{grid-column:1 / -1}
-      .triage-link{margin-left:0}
     }
     @media (max-width:900px){
       .mobile-cta{display:flex}
@@ -633,8 +630,7 @@
       .tcell{padding:13px 13px}
       .tcell-v{font-size:22px}
       .triage-two{grid-template-columns:1fr}
-      .triage-actions .btn{flex:1 1 calc(50% - 4px);height:44px;padding:0 10px;font-size:13.5px}
-      .triage-actions .btn-secondary{flex-basis:100%}
+      .triage-actions .btn{flex:1 1 100%;height:44px;padding:0 12px;font-size:13.5px}
       .about-points{grid-template-columns:1fr 1fr;gap:8px}
       .facts{padding:6px 16px}
       .fact-row{flex-direction:column;gap:2px}
@@ -1211,10 +1207,7 @@
             </div>
 
             <div class="triage-actions">
-              <a class="btn btn-kakao" id="triageKakao" href="https://open.kakao.com/o/s6rgseyg" target="_blank" rel="noopener">카톡으로 상담</a>
-              <a class="btn btn-primary" id="triageCall" href="tel:07077680089">전화 연결</a>
-              <button class="btn btn-secondary" id="triageCopy" type="button">상담 내용 복사</button>
-              <a class="triage-link" id="triageLink" href="https://forentek.kr/kakao-recovery.html" target="_blank" rel="noopener">분야 상세 안내 ↗</a>
+              <a class="btn btn-primary" id="triageDetail" href="https://forentek.kr/kakao-recovery.html" target="_blank" rel="noopener">카카오톡·문자 포렌식 상세 정보 ↗</a>
             </div>
             <p class="triage-foot">※ 위 시간은 일반적인 안내 기준이며, 기기 상태에 따라 달라질 수 있습니다. 증거감정서는 필요 여부를 상담 후 함께 결정하며 먼저 권하지 않습니다.</p>
           </div>
@@ -2298,8 +2291,7 @@
           '대리인 의뢰 시: 명의자 인감 날인 위임장 · 인감증명서'
         ],
         caution: '카카오톡·문자 앱을 열거나 새 메시지를 수신하지 마세요. 기기 사용 자체가 삭제된 흔적을 덮어쓸 수 있습니다.',
-        kakaoLabel: "카톡으로 '카톡·문자' 상담",
-        callLabel: "전화로 '카톡·문자' 상담",
+        detailLabel: '카카오톡·문자 포렌식 상세 정보 ↗',
         link: 'https://forentek.kr/kakao-recovery.html'
       },
       call: {
@@ -2313,8 +2305,7 @@
           '통화녹음 백업 파일이 있다면 함께 지참'
         ],
         caution: '통화녹음 앱을 실행하거나 기기를 초기화하지 마세요. 전원을 반복해 껐다 켜지 말고 그대로 가져오세요.',
-        kakaoLabel: "카톡으로 '통화녹음' 상담",
-        callLabel: "전화로 '통화녹음' 상담",
+        detailLabel: '통화녹음 복구 상세 정보 ↗',
         link: 'https://forentek.kr/call-recording-recovery.html'
       },
       media: {
@@ -2328,8 +2319,7 @@
           '대리인 의뢰 시: 위임장 · 인감증명서'
         ],
         caution: '새 사진을 찍거나 앨범·휴지통을 비우지 마세요. 클라우드 동기화가 켜져 있다면 잠시 꺼 두세요.',
-        kakaoLabel: "카톡으로 '사진·영상' 상담",
-        callLabel: "전화로 '사진·영상' 상담",
+        detailLabel: '사진·동영상 복구 상세 정보 ↗',
         link: 'https://forentek.kr/photo-recovery.html'
       },
       blackbox: {
@@ -2343,8 +2333,7 @@
           '대리인 의뢰 시: 위임 관련 확인 서류'
         ],
         caution: '메모리카드에 새 녹화가 덮어쓰이지 않게 전원을 분리해 주세요. 포맷·초기화는 하지 마세요.',
-        kakaoLabel: "카톡으로 '블랙박스' 상담",
-        callLabel: "전화로 '블랙박스' 상담",
+        detailLabel: '블랙박스 복구 상세 정보 ↗',
         link: 'https://forentek.kr/blackbox-recovery.html'
       },
       storage: {
@@ -2358,8 +2347,7 @@
           '기업 의뢰 시: 사업자등록증 사본'
         ],
         caution: '전원을 반복해 연결하지 말고, 포맷이나 복구 프로그램 실행을 멈춰 주세요. 소음이 나면 즉시 전원을 분리하세요.',
-        kakaoLabel: "카톡으로 'USB·외장하드' 상담",
-        callLabel: "전화로 'USB·외장하드' 상담",
+        detailLabel: 'USB·외장하드 복구 상세 정보 ↗',
         link: 'https://forentek.kr/usb-hdd-recovery.html'
       }
     };
@@ -2370,18 +2358,13 @@
     var triageDesc = document.getElementById('triageDesc');
     var triagePrep = document.getElementById('triagePrep');
     var triageCaution = document.getElementById('triageCaution');
-    var triageKakao = document.getElementById('triageKakao');
-    var triageCall = document.getElementById('triageCall');
-    var triageCopy = document.getElementById('triageCopy');
-    var triageLink = document.getElementById('triageLink');
-    var triageCurrent = 'messenger';
+    var triageDetail = document.getElementById('triageDetail');
 
     var CHECK_SVG = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
     function renderTriage(key) {
       var d = TRIAGE[key];
       if (!d) return;
-      triageCurrent = key;
       triageOpts.forEach(function (b) {
         var on = b.getAttribute('data-key') === key;
         b.setAttribute('aria-selected', on ? 'true' : 'false');
@@ -2393,28 +2376,13 @@
         return '<li>' + CHECK_SVG + '<span>' + item + '</span></li>';
       }).join('');
       triageCaution.textContent = d.caution;
-      triageKakao.textContent = d.kakaoLabel;
-      triageCall.textContent = d.callLabel;
-      triageLink.href = d.link;
+      triageDetail.textContent = d.detailLabel;
+      triageDetail.href = d.link;
     }
     triageOpts.forEach(function (btn) {
       btn.addEventListener('click', function () { renderTriage(btn.getAttribute('data-key')); });
     });
     renderTriage('messenger');
-
-    triageCopy.addEventListener('click', function () {
-      var d = TRIAGE[triageCurrent];
-      var text = '[포렌텍 상담 문의] 증상: ' + d.cat + ' (' + d.title + ')\n'
-        + '· 1차 확인 예상: 1~3시간\n'
-        + '· 전체 기간: 최대 2주 (기기 상태에 따라 다름)\n'
-        + '· 준비물: ' + d.prep.join(', ') + '\n'
-        + '· 주의사항: ' + d.caution;
-      copyText(text).then(function () {
-        showToast('상담 내용을 복사했습니다. 카카오톡에 붙여넣어 보내 주세요.');
-      }).catch(function () {
-        showToast('복사에 실패했습니다. 다시 시도해 주세요.');
-      });
-    });
 
     /* ── 2) Archive: search + filter + modal ───────── */
     var ARCHIVE = {
